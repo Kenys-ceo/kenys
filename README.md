@@ -56,7 +56,7 @@ I'm a developer passionate about creating web experiences. This portfolio demons
 
 ## 📧 Contact
 
-- Email: your-email@example.com
+- Email: kenysuwi@gmail.com
 - LinkedIn: [Your Profile](https://linkedin.com)
 - GitHub: [@Kenys-ceo](https://github.com/Kenys-ceo)
 
